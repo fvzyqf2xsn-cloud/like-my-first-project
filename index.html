@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="description" content="Happy Harry's Dog Grooming - friendly, professional grooming for every breed. Book online, get an instant price, and treat your pup to a spa day." />
+<title>Happy Harry's Dog Grooming - Tail-Wagging Service for Every Pup</title>
+<style>
+  :root{
+    --cream:#fff8ec;
+    --sun:#ffc857;
+    --coral:#ff7a59;
+    --teal:#2ec4b6;
+    --navy:#1f3a5f;
+    --ink:#222;
+    --muted:#5b6577;
+    --shadow:0 10px 30px rgba(31,58,95,.12);
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;font-family:'Nunito',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px;
+  }
+  h1,h2,h3{font-family:'Fredoka','Nunito',sans-serif;line-height:1.15;color:var(--navy);margin:0 0 .4em}
+  h1{font-size:clamp(2.2rem,5vw,3.6rem)}
+  h2{font-size:clamp(1.8rem,3.6vw,2.6rem);text-align:center;margin-bottom:.2em}
+  h3{font-size:1.3rem}
+  p{margin:0 0 1em}
+  a{color:var(--coral);text-decoration:none}
+  a:hover,a:focus{text-decoration:underline}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .btn{
+    display:inline-block;background:var(--coral);color:#fff;padding:14px 26px;border-radius:999px;
+    font-weight:800;border:none;cursor:pointer;font-size:1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,background .2s ease;
+  }
+  .btn:hover,.btn:focus{transform:translateY(-2px);background:#ff6442;text-decoration:none;color:#fff}
+  .btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+  .btn.ghost:hover{background:var(--navy);color:#fff}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(255,248,236,.95);backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(31,58,95,.08);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--navy)}
+  .logo .paw{
+    width:42px;height:42px;border-radius:50%;background:var(--sun);display:grid;place-items:center;
+    box-shadow:var(--shadow);font-size:22px;
+  }
+  nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav a{color:var(--navy);font-weight:700}
+  .nav .btn{padding:10px 18px}
+
+  /* Hero */
+  .hero{
+    background:radial-gradient(1100px 500px at 80% -10%,#ffe9bd 0%,transparent 60%),
+               radial-gradient(800px 400px at -10% 110%,#c5f1ec 0%,transparent 60%),
+               var(--cream);
+    padding:60px 0 80px;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .hero p.lead{font-size:1.2rem;color:var(--muted);max-width:520px}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+  .hero-bubble{
+    background:#fff;border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);
+    display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px;text-align:center;
+  }
+  .hero-bubble div b{display:block;color:var(--coral);font-size:1.5rem}
+  .hero-bubble div span{font-size:.85rem;color:var(--muted)}
+  .hero-art{
+    aspect-ratio:1/1;background:linear-gradient(140deg,var(--sun),var(--coral));
+    border-radius:50%;display:grid;place-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden;
+  }
+  .hero-art svg{width:78%;height:78%}
+  .hero-art .badge{
+    position:absolute;background:#fff;border-radius:999px;padding:8px 14px;font-weight:800;color:var(--navy);
+    box-shadow:var(--shadow);font-size:.9rem;
+  }
+  .badge.b1{top:8%;left:6%}
+  .badge.b2{bottom:10%;right:4%}
+  @media (max-width:780px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-art{max-width:340px;margin:0 auto}
+    nav ul{order:3;width:100%;justify-content:center}
+  }
+
+  section{padding:70px 0}
+  .section-intro{text-align:center;color:var(--muted);max-width:640px;margin:0 auto 40px}
+
+  /* Services */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .card{
+    background:#fff;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);
+    transition:transform .2s ease;border-top:5px solid var(--sun);
+  }
+  .card:nth-child(2){border-top-color:var(--coral)}
+  .card:nth-child(3){border-top-color:var(--teal)}
+  .card:nth-child(4){border-top-color:#9b6cd1}
+  .card:nth-child(5){border-top-color:#3aa3ff}
+  .card:nth-child(6){border-top-color:#f06292}
+  .card:hover{transform:translateY(-6px)}
+  .card .icon{font-size:2rem;margin-bottom:6px}
+  .card .price{display:inline-block;background:var(--cream);color:var(--navy);font-weight:800;border-radius:999px;padding:4px 12px;margin-top:8px;font-size:.95rem}
+  .card ul{padding-left:18px;margin:8px 0 0;color:var(--muted)}
+  .card li{margin-bottom:4px}
+
+  /* Calculator */
+  .calc{
+    background:#fff;border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);
+    display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start;
+  }
+  .calc h3{margin-top:0}
+  .field{margin-bottom:16px}
+  label{display:block;font-weight:700;margin-bottom:6px;color:var(--navy)}
+  select,input[type=text],input[type=tel],input[type=email],input[type=date],textarea{
+    width:100%;padding:12px 14px;border:2px solid #e3e6ee;border-radius:12px;font-size:1rem;font-family:inherit;background:#fff;
+    transition:border-color .15s ease;
+  }
+  select:focus,input:focus,textarea:focus{outline:none;border-color:var(--coral)}
+  .check-row{display:flex;flex-wrap:wrap;gap:10px}
+  .check-row label{
+    display:flex;align-items:center;gap:8px;background:var(--cream);padding:8px 14px;border-radius:999px;
+    cursor:pointer;font-weight:600;border:2px solid transparent;
+  }
+  .check-row input{accent-color:var(--coral)}
+  .check-row label:has(input:checked){border-color:var(--coral);background:#fff5f0}
+  .total{
+    background:linear-gradient(140deg,var(--navy),#2c4f80);color:#fff;border-radius:var(--radius);padding:24px;
+    text-align:center;
+  }
+  .total .num{font-size:3rem;font-family:'Fredoka',sans-serif;color:var(--sun);font-weight:700;line-height:1}
+  .total small{opacity:.85}
+  @media (max-width:780px){.calc{grid-template-columns:1fr}}
+
+  /* Quiz */
+  .quiz{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);max-width:720px;margin:0 auto}
+  .quiz-step{display:none}
+  .quiz-step.active{display:block;animation:fade .3s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .options{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+  .options button{
+    background:var(--cream);border:2px solid transparent;padding:18px;border-radius:14px;cursor:pointer;
+    font-weight:700;color:var(--navy);font-size:1rem;transition:all .15s ease;
+  }
+  .options button:hover{border-color:var(--coral);background:#fff5f0;transform:translateY(-2px)}
+  .progress{height:8px;background:#eef0f6;border-radius:999px;overflow:hidden;margin-bottom:20px}
+  .progress div{height:100%;background:var(--teal);width:0;transition:width .3s ease}
+  .quiz-result{text-align:center}
+  .quiz-result .pkg{font-size:2rem;color:var(--coral);font-weight:800;font-family:'Fredoka',sans-serif}
+
+  /* Testimonials */
+  .testimonials{position:relative}
+  .t-track{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 4px 24px}
+  .t-track::-webkit-scrollbar{height:8px}
+  .t-track::-webkit-scrollbar-thumb{background:var(--teal);border-radius:99px}
+  .quote{
+    flex:0 0 320px;scroll-snap-align:start;background:#fff;border-radius:var(--radius);padding:24px;
+    box-shadow:var(--shadow);
+  }
+  .quote .stars{color:var(--sun);font-size:1.1rem;margin-bottom:8px}
+  .quote .who{display:flex;align-items:center;gap:10px;margin-top:14px}
+  .quote .avatar{width:42px;height:42px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-size:22px}
+  .quote .who b{display:block;color:var(--navy)}
+  .quote .who span{color:var(--muted);font-size:.9rem}
+
+  /* FAQ */
+  .faq details{
+    background:#fff;border-radius:14px;padding:6px 22px;box-shadow:var(--shadow);margin-bottom:12px;
+  }
+  .faq summary{cursor:pointer;font-weight:800;color:var(--navy);padding:14px 0;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:'+';font-size:1.6rem;color:var(--coral);transition:transform .2s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq p{padding-bottom:14px;color:var(--muted);margin:0}
+
+  /* Booking */
+  .book{background:linear-gradient(160deg,var(--navy),#2c4f80);color:#fff;padding:70px 0}
+  .book h2{color:#fff}
+  .book .section-intro{color:#cfd6e3}
+  .book-form{
+    background:#fff;color:var(--ink);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow);
+    max-width:780px;margin:0 auto;
+  }
+  .book-form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media (max-width:600px){.book-form .row{grid-template-columns:1fr}}
+  .success{
+    background:#d8f3ea;color:#0f5d44;padding:18px;border-radius:14px;margin-top:16px;font-weight:700;display:none;
+  }
+  .success.show{display:block}
+
+  footer{background:#16263f;color:#cfd6e3;padding:50px 0 24px;text-align:center}
+  footer .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;text-align:left;margin-bottom:30px}
+  footer h4{color:#fff;margin-top:0}
+  footer a{color:var(--sun)}
+  footer .copyright{border-top:1px solid #2a3c5a;padding-top:20px;font-size:.9rem;opacity:.8}
+
+  /* Floating chat bubble */
+  .chat-fab{
+    position:fixed;bottom:22px;right:22px;background:var(--coral);color:#fff;border:none;border-radius:50%;
+    width:60px;height:60px;font-size:28px;cursor:pointer;box-shadow:var(--shadow);z-index:60;
+    transition:transform .15s ease;
+  }
+  .chat-fab:hover{transform:scale(1.08)}
+  .chat-panel{
+    position:fixed;bottom:92px;right:22px;width:300px;background:#fff;border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:18px;z-index:60;display:none;
+  }
+  .chat-panel.show{display:block;animation:fade .25s ease}
+  .chat-panel h4{margin:0 0 8px;color:var(--navy)}
+  .chat-panel p{font-size:.95rem;color:var(--muted);margin:0 0 12px}
+
+  /* Skip link for keyboard / screen-reader users */
+  .skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:8px 14px;z-index:100}
+  .skip:focus{left:8px;top:8px}
+
+  /* Reveal-on-scroll */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<a href="#main" class="skip">Skip to main content</a>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="logo" aria-label="Happy Harry's Dog Grooming home">
+      <span class="paw" aria-hidden="true">🐾</span>
+      Happy Harry's
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#calculator">Price Estimator</a></li>
+        <li><a href="#quiz">Find Your Plan</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="#book">Book Now</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Where every dog leaves <span style="color:var(--coral)">happy</span>, fluffy &amp; tail-wagging.</h1>
+      <p class="lead">Friendly, expert grooming for puppies, seniors, and everyone in between. Gentle hands, fear-free techniques, and a spa day your pup will actually look forward to.</p>
+      <div class="hero-cta">
+        <a href="#book" class="btn">📅 Book a Spa Day</a>
+        <a href="#calculator" class="btn ghost">💸 Get a Price</a>
+      </div>
+      <div class="hero-bubble" role="list">
+        <div role="listitem"><b>4,200+</b><span>Happy pups groomed</span></div>
+        <div role="listitem"><b>4.9★</b><span>Average rating</span></div>
+        <div role="listitem"><b>15 yrs</b><span>Pampering since 2010</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="badge b1">Fear-free certified ✨</span>
+      <span class="badge b2">Walk-in nail trims!</span>
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- Cute dog illustration -->
+        <ellipse cx="100" cy="150" rx="62" ry="38" fill="#fff8ec"/>
+        <circle cx="100" cy="92" r="55" fill="#fff8ec"/>
+        <ellipse cx="62" cy="70" rx="18" ry="28" fill="#8b5a3c" transform="rotate(-20 62 70)"/>
+        <ellipse cx="138" cy="70" rx="18" ry="28" fill="#8b5a3c" transform="rotate(20 138 70)"/>
+        <circle cx="82" cy="90" r="6" fill="#1f3a5f"/>
+        <circle cx="118" cy="90" r="6" fill="#1f3a5f"/>
+        <circle cx="84" cy="88" r="2" fill="#fff"/>
+        <circle cx="120" cy="88" r="2" fill="#fff"/>
+        <ellipse cx="100" cy="108" rx="8" ry="6" fill="#1f3a5f"/>
+        <path d="M92 118 Q100 128 108 118" stroke="#1f3a5f" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M100 118 L100 124" stroke="#1f3a5f" stroke-width="3" stroke-linecap="round"/>
+        <!-- Bow tie -->
+        <path d="M85 130 L100 138 L115 130 L115 146 L100 138 L85 146 Z" fill="#ff7a59"/>
+        <circle cx="100" cy="138" r="3" fill="#fff"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <h2 class="reveal">Our Tail-Wagging Services</h2>
+    <p class="section-intro reveal">From a quick freshen-up to the full pampering experience, every service is hand-tailored to your pup's coat, breed, and personality.</p>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="icon">🛁</div>
+        <h3>The Bath &amp; Brush</h3>
+        <p>Warm bubbly bath, blow-dry, brush-out, and a spritz of doggy cologne.</p>
+        <ul><li>Gentle shampoo &amp; conditioner</li><li>Ear cleaning</li><li>Nail trim</li></ul>
+        <span class="price">From $35</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon">✂️</div>
+        <h3>Full Groom</h3>
+        <p>Breed-specific haircut, bath, blow-dry, sanitary trim, and finishing touches.</p>
+        <ul><li>Custom styling</li><li>Paw pad trim</li><li>Bandana or bow</li></ul>
+        <span class="price">From $65</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon">🐾</div>
+        <h3>Puppy's First Spa</h3>
+        <p>A gentle introduction designed to make grooming a happy experience for life.</p>
+        <ul><li>Slow &amp; reassuring pace</li><li>Treats &amp; praise</li><li>Confidence building</li></ul>
+        <span class="price">From $40</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon">👴</div>
+        <h3>Senior &amp; Special-Needs</h3>
+        <p>Extra-gentle handling, padded tables, and frequent breaks for comfort.</p>
+        <ul><li>Mobility-friendly</li><li>Calming environment</li><li>Vet-approved products</li></ul>
+        <span class="price">From $55</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon">💅</div>
+        <h3>Quick Touch-Ups</h3>
+        <p>Walk-in services for in-between groom days when you just need a little tidy.</p>
+        <ul><li>Nail trim &amp; grind</li><li>Teeth brushing</li><li>Anal gland express</li></ul>
+        <span class="price">From $15</span>
+      </div>
+      <div class="card reveal">
+        <div class="icon">✨</div>
+        <h3>The Royal Treatment</h3>
+        <p>Our signature spa package with everything your pup deserves and more.</p>
+        <ul><li>Blueberry facial</li><li>Deshedding treatment</li><li>Pawdicure &amp; cologne</li></ul>
+        <span class="price">From $95</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE CALCULATOR -->
+<section id="calculator" style="background:#fff5e6">
+  <div class="wrap">
+    <h2 class="reveal">Instant Price Estimator</h2>
+    <p class="section-intro reveal">Tell us about your pup and we'll give you a transparent estimate in seconds. No surprises.</p>
+    <div class="calc reveal">
+      <div>
+        <div class="field">
+          <label for="size">Dog size</label>
+          <select id="size">
+            <option value="25">Tiny (under 15 lb)</option>
+            <option value="35" selected>Small (15-30 lb)</option>
+            <option value="50">Medium (30-60 lb)</option>
+            <option value="70">Large (60-90 lb)</option>
+            <option value="90">Giant (90+ lb)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="coat">Coat type</label>
+          <select id="coat">
+            <option value="0">Smooth / short</option>
+            <option value="10" selected>Medium / wavy</option>
+            <option value="20">Long / double coat</option>
+            <option value="25">Curly / doodle</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service">
+            <option value="35">Bath &amp; Brush</option>
+            <option value="65" selected>Full Groom</option>
+            <option value="40">Puppy's First Spa</option>
+            <option value="55">Senior &amp; Special-Needs</option>
+            <option value="95">Royal Treatment</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Add-ons</label>
+          <div class="check-row">
+            <label><input type="checkbox" class="addon" value="10"> 🦷 Teeth brushing (+$10)</label>
+            <label><input type="checkbox" class="addon" value="15"> ✨ Deshedding (+$15)</label>
+            <label><input type="checkbox" class="addon" value="12"> 🫐 Blueberry facial (+$12)</label>
+            <label><input type="checkbox" class="addon" value="8"> 💅 Nail polish (+$8)</label>
+            <label><input type="checkbox" class="addon" value="20"> 🚐 Pickup &amp; drop-off (+$20)</label>
+          </div>
+        </div>
+      </div>
+      <div class="total" aria-live="polite">
+        <small>Estimated total</small>
+        <div class="num"><span id="totalNum">75</span></div>
+        <small id="totalNote">Final price confirmed at drop-off after coat assessment.</small>
+        <div style="margin-top:18px"><a href="#book" class="btn" style="background:var(--sun);color:var(--navy)">Book this groom →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <div class="wrap">
+    <h2 class="reveal">Find Your Pup's Perfect Plan</h2>
+    <p class="section-intro reveal">Answer 4 quick questions and we'll recommend the package your dog will love most.</p>
+    <div class="quiz reveal">
+      <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+
+      <div class="quiz-step active" data-step="1">
+        <h3>How often does your dog get groomed?</h3>
+        <div class="options">
+          <button data-score="1">First-timer</button>
+          <button data-score="2">Once or twice a year</button>
+          <button data-score="3">Every few months</button>
+          <button data-score="4">Like clockwork (monthly)</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="2">
+        <h3>How would you describe your pup's personality?</h3>
+        <div class="options">
+          <button data-score="1">Shy &amp; sensitive</button>
+          <button data-score="2">Calm &amp; chill</button>
+          <button data-score="3">Energetic &amp; social</button>
+          <button data-score="4">A total diva 👑</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="3">
+        <h3>What's most important to you?</h3>
+        <div class="options">
+          <button data-score="1">A gentle, stress-free vibe</button>
+          <button data-score="2">A clean, fresh-smelling pup</button>
+          <button data-score="3">A picture-perfect haircut</button>
+          <button data-score="4">The full pampering experience</button>
+        </div>
+      </div>
+
+      <div class="quiz-step" data-step="4">
+        <h3>How old is your dog?</h3>
+        <div class="options">
+          <button data-score="1">Puppy (under 1 year)</button>
+          <button data-score="2">Young adult (1-5)</button>
+          <button data-score="3">Adult (5-10)</button>
+          <button data-score="4">Senior (10+)</button>
+        </div>
+      </div>
+
+      <div class="quiz-step quiz-result" data-step="5">
+        <div style="font-size:3rem">🎉</div>
+        <p>We recommend the</p>
+        <div class="pkg" id="quizPkg">Full Groom</div>
+        <p id="quizDesc" style="color:var(--muted)">A breed-tailored haircut, bath, blow-dry, and finishing touches your pup will love.</p>
+        <a href="#book" class="btn">Book this package</a>
+        <button class="btn ghost" style="margin-left:8px" onclick="restartQuiz()">Start over</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="reviews" style="background:#eafaf6">
+  <div class="wrap testimonials">
+    <h2 class="reveal">Wagging Reviews</h2>
+    <p class="section-intro reveal">Don't take our word for it - hear from the humans behind the happy tails.</p>
+    <div class="t-track" id="tTrack">
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>"Bailey is terrified of new places, but Harry's team made her feel like royalty. She came home looking - and acting - like a brand new pup."</p>
+        <div class="who"><div class="avatar">🐶</div><div><b>Maria S.</b><span>Cocker Spaniel mom</span></div></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>"My senior pug Otis can't stand long appointments. Their gentle, break-friendly approach is a game-changer. Thank you!"</p>
+        <div class="who"><div class="avatar">🦮</div><div><b>James T.</b><span>Pug dad</span></div></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>"Bringing in our doodle puppy for his first groom was so easy. They explained everything and he had a blast."</p>
+        <div class="who"><div class="avatar">🐩</div><div><b>The Patel family</b><span>Bernedoodle parents</span></div></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>"Best groomers in town, hands down. Online booking is so easy and the pickup service saves my life on busy weeks."</p>
+        <div class="who"><div class="avatar">🐕</div><div><b>Aaliyah W.</b><span>Golden Retriever mom</span></div></div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>"The transparent pricing is a breath of fresh air. No surprise bills, just a happy, beautifully groomed Schnauzer."</p>
+        <div class="who"><div class="avatar">🐕‍🦺</div><div><b>Dieter K.</b><span>Schnauzer dad</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap" style="max-width:780px">
+    <h2 class="reveal">Frequently Wagged Questions</h2>
+    <p class="section-intro reveal">Everything you'd want to know before your pup's first visit.</p>
+    <div class="faq reveal">
+      <details>
+        <summary>Do you groom every breed?</summary>
+        <p>Yes! From Chihuahuas to Great Danes, smooth coats to curly doodles - our certified groomers are trained on every breed standard and any custom style you'd like.</p>
+      </details>
+      <details>
+        <summary>What if my dog is anxious or has never been groomed?</summary>
+        <p>We're fear-free certified. We go at your pup's pace with treats, breaks, and lots of reassurance. Just let us know in the booking notes and we'll plan extra time.</p>
+      </details>
+      <details>
+        <summary>How long does an appointment take?</summary>
+        <p>Most full grooms take 2-3 hours from drop-off to pickup. We never crate-dry or rush, and we'll text you when your pup is ready.</p>
+      </details>
+      <details>
+        <summary>Do you require vaccinations?</summary>
+        <p>Yes, we require up-to-date Rabies, DHPP, and Bordetella vaccines for the safety of every pup in our care. You can email records to hello@happyharrysgrooming.com.</p>
+      </details>
+      <details>
+        <summary>Do you offer pickup and drop-off?</summary>
+        <p>We do! Add it on at booking for a flat $20 within 10 miles. Perfect for busy parents and folks without a car.</p>
+      </details>
+      <details>
+        <summary>What's your cancellation policy?</summary>
+        <p>Life happens. Just give us 24 hours notice and we'll happily reschedule with no fee.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="book" class="book">
+  <div class="wrap">
+    <h2 class="reveal">Book Your Pup's Spa Day</h2>
+    <p class="section-intro reveal">Pick a date, tell us about your dog, and we'll confirm by text within an hour.</p>
+    <form class="book-form reveal" id="bookForm" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="ownerName">Your name</label>
+          <input id="ownerName" type="text" required placeholder="Sam Smith" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input id="phone" type="tel" required placeholder="(555) 123-4567" autocomplete="tel">
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" type="email" required placeholder="sam@example.com" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="dogName">Dog's name</label>
+          <input id="dogName" type="text" required placeholder="Biscuit">
+        </div>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="breed">Breed (or "mix")</label>
+          <input id="breed" type="text" placeholder="Goldendoodle">
+        </div>
+        <div class="field">
+          <label for="date">Preferred date</label>
+          <input id="date" type="date" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="serviceChoice">Service</label>
+        <select id="serviceChoice">
+          <option>Bath &amp; Brush</option>
+          <option selected>Full Groom</option>
+          <option>Puppy's First Spa</option>
+          <option>Senior &amp; Special-Needs</option>
+          <option>Quick Touch-Up</option>
+          <option>The Royal Treatment</option>
+          <option>Not sure - help me choose</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="notes">Anything we should know? (anxiety, medical needs, style preferences)</label>
+        <textarea id="notes" rows="3" placeholder="Biscuit gets nervous around blow-dryers, please go slow!"></textarea>
+      </div>
+      <button type="submit" class="btn" style="width:100%;font-size:1.1rem;padding:16px">🎉 Request my appointment</button>
+      <div class="success" id="bookSuccess">
+        🐾 Got it! We'll text <span id="successName">you</span> within the hour to confirm. Can't wait to meet your pup!
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- FLOATING CHAT -->
+<button class="chat-fab" id="chatFab" aria-label="Open chat" aria-expanded="false">💬</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Quick contact">
+  <h4>Hi, I'm Harry! 🐾</h4>
+  <p>Have a question? Text us at <a href="sms:+15551234567">(555) 123-4567</a> or email <a href="mailto:hello@happyharrysgrooming.com">hello@happyharrysgrooming.com</a>. We reply in minutes during open hours.</p>
+  <a href="#book" class="btn" style="width:100%;text-align:center">Book online instead</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h4>🐾 Happy Harry's</h4>
+        <p>Friendly, professional dog grooming in your neighborhood since 2010. Tail-wagging guaranteed.</p>
+      </div>
+      <div>
+        <h4>Visit us</h4>
+        <p>123 Bark Avenue<br>Tailwag, ST 00000</p>
+        <p><a href="tel:+15551234567">(555) 123-4567</a><br><a href="mailto:hello@happyharrysgrooming.com">hello@happyharrysgrooming.com</a></p>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Mon-Fri: 8am - 6pm<br>Saturday: 9am - 5pm<br>Sunday: Resting our paws 💤</p>
+      </div>
+      <div>
+        <h4>Follow our wagging</h4>
+        <p>📸 Instagram &nbsp; 🎵 TikTok &nbsp; 📘 Facebook<br>@happyharrysgrooming</p>
+      </div>
+    </div>
+    <div class="copyright">&copy; <span id="year"></span> Happy Harry's Dog Grooming. Made with belly rubs &amp; love.</div>
+  </div>
+</footer>
+
+<script>
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Price calculator
+  const sizeEl = document.getElementById('size');
+  const coatEl = document.getElementById('coat');
+  const serviceEl = document.getElementById('service');
+  const addons = document.querySelectorAll('.addon');
+  const totalNum = document.getElementById('totalNum');
+
+  function recalc(){
+    let total = parseInt(serviceEl.value,10)
+              + parseInt(coatEl.value,10)
+              + Math.round((parseInt(sizeEl.value,10) - 35) * 0.4);
+    addons.forEach(a => { if(a.checked) total += parseInt(a.value,10); });
+    if(total < 15) total = 15;
+    totalNum.textContent = total;
+  }
+  [sizeEl,coatEl,serviceEl].forEach(el => el.addEventListener('change', recalc));
+  addons.forEach(a => a.addEventListener('change', recalc));
+  recalc();
+
+  // Quiz
+  let step = 1;
+  let score = 0;
+  const totalSteps = 4;
+  const progressBar = document.getElementById('progressBar');
+
+  document.querySelectorAll('.quiz-step .options button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      score += parseInt(btn.dataset.score,10);
+      step++;
+      updateQuiz();
+    });
+  });
+
+  function updateQuiz(){
+    document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+    if(step <= totalSteps){
+      document.querySelector(`.quiz-step[data-step="${step}"]`).classList.add('active');
+      progressBar.style.width = ((step-1) / totalSteps * 100) + '%';
+    } else {
+      progressBar.style.width = '100%';
+      const result = document.querySelector('.quiz-step[data-step="5"]');
+      result.classList.add('active');
+      const pkg = document.getElementById('quizPkg');
+      const desc = document.getElementById('quizDesc');
+      // Score range: 4 (gentle) to 16 (royal)
+      if(score <= 6){
+        pkg.textContent = "Puppy's First Spa";
+        desc.textContent = "A gentle, slow-paced introduction to grooming - perfect for shy pups and first-timers.";
+      } else if(score <= 9){
+        pkg.textContent = "Bath & Brush";
+        desc.textContent = "A clean, fresh-smelling pup with minimal fuss. Great for low-maintenance coats.";
+      } else if(score <= 12){
+        pkg.textContent = "Full Groom";
+        desc.textContent = "A breed-tailored haircut, bath, blow-dry, and finishing touches your pup will love.";
+      } else {
+        pkg.textContent = "The Royal Treatment";
+        desc.textContent = "Our signature spa package: full groom + blueberry facial, deshedding, pawdicure, and cologne.";
+      }
+    }
+  }
+
+  function restartQuiz(){
+    step = 1; score = 0;
+    document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+    document.querySelector('.quiz-step[data-step="1"]').classList.add('active');
+    progressBar.style.width = '0%';
+  }
+
+  // Booking form
+  const bookForm = document.getElementById('bookForm');
+  bookForm.addEventListener('submit', e => {
+    e.preventDefault();
+    if(!bookForm.checkValidity()){ bookForm.reportValidity(); return; }
+    document.getElementById('successName').textContent = document.getElementById('ownerName').value || 'you';
+    document.getElementById('bookSuccess').classList.add('show');
+    bookForm.reset();
+    document.getElementById('bookSuccess').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  // Set min date to today
+  const dateEl = document.getElementById('date');
+  dateEl.min = new Date().toISOString().split('T')[0];
+
+  // Chat panel
+  const fab = document.getElementById('chatFab');
+  const panel = document.getElementById('chatPanel');
+  fab.addEventListener('click', () => {
+    const open = panel.classList.toggle('show');
+    fab.setAttribute('aria-expanded', String(open));
+  });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
