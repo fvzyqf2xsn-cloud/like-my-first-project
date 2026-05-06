@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#ffb84d" />
+  <title>Happy Harry's Dog Grooming — Tail-wagging cuts, baths & spa days</title>
+  <meta name="description" content="Happy Harry's is a friendly, gentle dog grooming studio for every breed, age and personality. Book a bath, full groom, nail trim, de-shed or pamper package online." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%90%B6%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <a href="#top" class="brand" aria-label="Happy Harry's home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="40" height="40">
+          <circle cx="32" cy="32" r="30" fill="#ffd27a"/>
+          <circle cx="22" cy="28" r="3.2" fill="#3a2a1a"/>
+          <circle cx="42" cy="28" r="3.2" fill="#3a2a1a"/>
+          <ellipse cx="32" cy="38" rx="5" ry="4" fill="#3a2a1a"/>
+          <path d="M27 42 Q32 48 37 42" stroke="#3a2a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <ellipse cx="10" cy="20" rx="6" ry="10" fill="#c98a3a" transform="rotate(-25 10 20)"/>
+          <ellipse cx="54" cy="20" rx="6" ry="10" fill="#c98a3a" transform="rotate(25 54 20)"/>
+        </svg>
+      </span>
+      <span class="brand-text">Happy Harry's<small>Dog Grooming</small></span>
+    </a>
+
+    <nav aria-label="Primary">
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul id="menu" class="menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#estimator">Price it</a></li>
+        <li><a href="#book">Book</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="theme-btn" aria-label="Toggle dark mode">
+      <span class="theme-icon" aria-hidden="true">🌙</span>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">⭐ Rated 4.9 by 800+ happy pups</p>
+        <h1>Tail-wagging grooming<br/>for every good dog.</h1>
+        <p class="lede">From wriggly puppies to grey-muzzled seniors, Happy Harry's gives every dog a calm, gentle spa day — and sends them home soft, fluffy and proud.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#book">Book a groom</a>
+          <a class="btn btn-ghost" href="#estimator">Get instant price</a>
+        </div>
+        <ul class="hero-strip">
+          <li>🛁 Gentle, fear-free</li>
+          <li>✂️ Breed-specific cuts</li>
+          <li>🐾 All sizes & ages</li>
+          <li>📍 In-studio & mobile</li>
+        </ul>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="bubble b1"></div>
+        <div class="bubble b2"></div>
+        <div class="bubble b3"></div>
+        <div class="bubble b4"></div>
+        <div class="bubble b5"></div>
+        <div class="dog-card">
+          <div class="dog-emoji" id="heroDog">🐕</div>
+          <div class="sparkle s1">✨</div>
+          <div class="sparkle s2">✨</div>
+          <div class="sparkle s3">✨</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST -->
+    <section class="trust">
+      <div class="trust-item"><strong>12+ yrs</strong><span>grooming experience</span></div>
+      <div class="trust-item"><strong>50+</strong><span>breeds groomed</span></div>
+      <div class="trust-item"><strong>0 stress</strong><span>fear-free handling</span></div>
+      <div class="trust-item"><strong>7 days</strong><span>open all week</span></div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <header class="section-head">
+        <p class="kicker">Services</p>
+        <h2>Everything your pup needs, under one roof.</h2>
+        <p class="sub">Click any card to see what's included. Mix and match — we'll build the perfect package for your dog.</p>
+      </header>
+
+      <div class="services-grid" id="servicesGrid">
+        <!-- filled by JS -->
+      </div>
+    </section>
+
+    <!-- PRICE ESTIMATOR -->
+    <section class="section alt" id="estimator">
+      <header class="section-head">
+        <p class="kicker">Instant Price</p>
+        <h2>How much will my dog's groom cost?</h2>
+        <p class="sub">Pick your dog's size, coat and the service. We'll give you a real estimate — no surprises.</p>
+      </header>
+
+      <div class="estimator">
+        <div class="est-controls">
+          <fieldset>
+            <legend>Dog size</legend>
+            <div class="chips" data-group="size">
+              <button class="chip" data-value="xs" data-mult="1">XS · under 5kg</button>
+              <button class="chip is-active" data-value="s" data-mult="1.15">Small · 5–10kg</button>
+              <button class="chip" data-value="m" data-mult="1.35">Medium · 10–20kg</button>
+              <button class="chip" data-value="l" data-mult="1.6">Large · 20–35kg</button>
+              <button class="chip" data-value="xl" data-mult="1.9">XL · 35kg+</button>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Coat type</legend>
+            <div class="chips" data-group="coat">
+              <button class="chip is-active" data-value="short" data-add="0">Short / smooth</button>
+              <button class="chip" data-value="medium" data-add="6">Medium / double</button>
+              <button class="chip" data-value="long" data-add="12">Long / curly</button>
+              <button class="chip" data-value="matted" data-add="20">Matted / neglected</button>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Service</legend>
+            <div class="chips" data-group="service">
+              <button class="chip" data-value="bath" data-base="25">Bath & tidy</button>
+              <button class="chip is-active" data-value="full" data-base="45">Full groom</button>
+              <button class="chip" data-value="puppy" data-base="30">Puppy first groom</button>
+              <button class="chip" data-value="senior" data-base="40">Senior gentle</button>
+              <button class="chip" data-value="deshed" data-base="50">De-shed treatment</button>
+              <button class="chip" data-value="spa" data-base="65">Spa day pamper</button>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Add-ons</legend>
+            <div class="addons">
+              <label><input type="checkbox" data-add="8"> Nail trim & file <span>+£8</span></label>
+              <label><input type="checkbox" data-add="6"> Teeth brushing <span>+£6</span></label>
+              <label><input type="checkbox" data-add="10"> Ear pluck & clean <span>+£10</span></label>
+              <label><input type="checkbox" data-add="12"> Blueberry facial <span>+£12</span></label>
+              <label><input type="checkbox" data-add="15"> Flea & tick treatment <span>+£15</span></label>
+              <label><input type="checkbox" data-add="20"> Mobile visit (your home) <span>+£20</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <aside class="est-result" aria-live="polite">
+          <p class="est-label">Your estimate</p>
+          <p class="est-price"><span id="estPrice">£52</span></p>
+          <p class="est-meta" id="estMeta">Small · short coat · full groom</p>
+          <ul class="est-includes" id="estIncludes"></ul>
+          <a class="btn btn-primary btn-block" href="#book" id="estBook">Book this groom</a>
+          <p class="fineprint">Final price confirmed at drop-off after a quick health & coat check. We'll never start work without your OK.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="section" id="book">
+      <header class="section-head">
+        <p class="kicker">Booking</p>
+        <h2>Reserve your pup's spa appointment</h2>
+        <p class="sub">Most dates fill 7–10 days ahead. We'll confirm by text within 1 hour.</p>
+      </header>
+
+      <form class="booking" id="bookingForm" novalidate>
+        <div class="steps" role="tablist">
+          <button type="button" class="step is-active" data-step="1" role="tab">1 · Your dog</button>
+          <button type="button" class="step" data-step="2" role="tab">2 · The groom</button>
+          <button type="button" class="step" data-step="3" role="tab">3 · You</button>
+          <button type="button" class="step" data-step="4" role="tab">4 · Done!</button>
+        </div>
+
+        <div class="step-panel is-active" data-panel="1">
+          <div class="grid-2">
+            <label>Dog's name<input required name="dogName" placeholder="e.g. Biscuit" /></label>
+            <label>Breed (or mix)<input name="breed" placeholder="e.g. Cockapoo" /></label>
+            <label>Age<select name="age">
+              <option>Puppy (under 1)</option><option selected>Adult (1–8)</option><option>Senior (8+)</option>
+            </select></label>
+            <label>Size<select name="size">
+              <option>XS — under 5kg</option><option selected>Small — 5–10kg</option>
+              <option>Medium — 10–20kg</option><option>Large — 20–35kg</option><option>XL — 35kg+</option>
+            </select></label>
+            <label class="full">Anything we should know? (anxious, sore spots, dislikes blow-dryer…)
+              <textarea name="notes" rows="3" placeholder="We tailor every groom — tell us your pup's quirks."></textarea>
+            </label>
+          </div>
+          <div class="step-actions"><button type="button" class="btn btn-primary" data-next="2">Next →</button></div>
+        </div>
+
+        <div class="step-panel" data-panel="2">
+          <div class="grid-2">
+            <label>Service<select name="service">
+              <option>Full groom</option><option>Bath & tidy</option><option>Puppy first groom</option>
+              <option>Senior gentle groom</option><option>De-shed treatment</option><option>Spa day pamper</option>
+              <option>Just a nail trim</option>
+            </select></label>
+            <label>Where?<select name="location">
+              <option>In studio (Harry's place)</option><option>Mobile (we come to you)</option>
+            </select></label>
+            <label>Preferred date<input type="date" name="date" /></label>
+            <label>Preferred time<select name="time">
+              <option>Morning (8–11)</option><option>Midday (11–2)</option><option>Afternoon (2–5)</option>
+            </select></label>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-prev="1">← Back</button>
+            <button type="button" class="btn btn-primary" data-next="3">Next →</button>
+          </div>
+        </div>
+
+        <div class="step-panel" data-panel="3">
+          <div class="grid-2">
+            <label>Your name<input required name="ownerName" /></label>
+            <label>Phone<input required type="tel" name="phone" placeholder="07…" /></label>
+            <label class="full">Email<input required type="email" name="email" /></label>
+            <label class="full check"><input type="checkbox" required /> I agree to the gentle-handling pawlicy and cancellation terms.</label>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-prev="2">← Back</button>
+            <button type="submit" class="btn btn-primary">Request booking 🐾</button>
+          </div>
+        </div>
+
+        <div class="step-panel done" data-panel="4">
+          <div class="celebrate">🎉</div>
+          <h3>Pawesome! Request received.</h3>
+          <p>We'll text you within an hour to confirm <strong id="confirmName">your dog</strong>'s appointment. Tail wags incoming.</p>
+          <a class="btn btn-ghost" href="#top">Back to top</a>
+        </div>
+      </form>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section alt" id="gallery">
+      <header class="section-head">
+        <p class="kicker">Wall of Floof</p>
+        <h2>Before & after — drag the slider</h2>
+        <p class="sub">Real customers, real transformations. Tap a card to flip it.</p>
+      </header>
+
+      <div class="gallery">
+        <button class="floof" aria-label="Show after photo">
+          <span class="front"><span class="emoji">🐩</span><span class="cap">Coco · before</span></span>
+          <span class="back"><span class="emoji">✨🐩✨</span><span class="cap">Coco · after</span></span>
+        </button>
+        <button class="floof" aria-label="Show after photo">
+          <span class="front"><span class="emoji">🐕</span><span class="cap">Bear · before</span></span>
+          <span class="back"><span class="emoji">✨🐕✨</span><span class="cap">Bear · after</span></span>
+        </button>
+        <button class="floof" aria-label="Show after photo">
+          <span class="front"><span class="emoji">🐶</span><span class="cap">Mochi · before</span></span>
+          <span class="back"><span class="emoji">✨🐶✨</span><span class="cap">Mochi · after</span></span>
+        </button>
+        <button class="floof" aria-label="Show after photo">
+          <span class="front"><span class="emoji">🦮</span><span class="cap">Rusty · before</span></span>
+          <span class="back"><span class="emoji">✨🦮✨</span><span class="cap">Rusty · after</span></span>
+        </button>
+        <button class="floof" aria-label="Show after photo">
+          <span class="front"><span class="emoji">🐕‍🦺</span><span class="cap">Pip · before</span></span>
+          <span class="back"><span class="emoji">✨🐕‍🦺✨</span><span class="cap">Pip · after</span></span>
+        </button>
+        <button class="floof" aria-label="Show after photo">
+          <span class="front"><span class="emoji">🐾</span><span class="cap">Daisy · before</span></span>
+          <span class="back"><span class="emoji">✨🐾✨</span><span class="cap">Daisy · after</span></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="reviews">
+      <header class="section-head">
+        <p class="kicker">Happy hoomans</p>
+        <h2>What our customers say</h2>
+      </header>
+
+      <div class="reviews" id="reviews-track">
+        <article class="review">
+          <p class="stars">★★★★★</p>
+          <blockquote>"Harry is a magician. My anxious rescue used to shake at the groomer — now she pulls me to the door."</blockquote>
+          <footer>— Sarah & Pepper 🐕</footer>
+        </article>
+        <article class="review">
+          <p class="stars">★★★★★</p>
+          <blockquote>"Best cockapoo cut we've ever had. Cute teddy face, no matting, fair price. We're customers for life."</blockquote>
+          <footer>— Dan & Biscuit 🐩</footer>
+        </article>
+        <article class="review">
+          <p class="stars">★★★★★</p>
+          <blockquote>"Our 14-year-old lab needs gentle handling. Harry sat on the floor with him for 20 minutes before starting. Worth every penny."</blockquote>
+          <footer>— Priya & Boomer 🦮</footer>
+        </article>
+        <article class="review">
+          <p class="stars">★★★★★</p>
+          <blockquote>"Mobile service was a game-changer for our reactive pup. Calm, kind, and the van smells like blueberries."</blockquote>
+          <footer>— The Okafor family 🐶</footer>
+        </article>
+      </div>
+
+      <div class="reviews-dots" id="reviews-dots" aria-hidden="true"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section alt about">
+      <div class="about-art" aria-hidden="true">
+        <div class="harry">
+          <div class="head">🧔🏻</div>
+          <div class="pups">🐶 🐕 🐩</div>
+        </div>
+      </div>
+      <div class="about-copy">
+        <p class="kicker">Meet Harry</p>
+        <h2>Hi, I'm Harry — and I'd rather be groomed by me, too.</h2>
+        <p>I've been a dog person since I could walk and a professional groomer for 12+ years. I trained in fear-free handling, breed-standard styling, and senior dog care. Every dog gets unhurried time, lots of treats, and a goodbye sticker.</p>
+        <ul class="badges">
+          <li>🎓 City & Guilds Level 3 Dog Grooming</li>
+          <li>💛 Fear-Free Certified Professional</li>
+          <li>🩺 Pet First Aid trained</li>
+          <li>🌿 Cruelty-free, paraben-free products</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <header class="section-head">
+        <p class="kicker">FAQ</p>
+        <h2>Common questions, friendly answers</h2>
+      </header>
+
+      <div class="faq">
+        <details>
+          <summary>How long does a groom take?</summary>
+          <p>Anywhere from 45 minutes (small short-coat tidy) to 3 hours (large doodle full groom). We never rush — calm dogs come out happier and look better.</p>
+        </details>
+        <details>
+          <summary>What if my dog is anxious or has never been groomed?</summary>
+          <p>That's our specialty. We offer free 15-minute "hello visits" so your dog can sniff the salon, meet Harry, and leave with a treat. No clippers, no pressure.</p>
+        </details>
+        <details>
+          <summary>Do you groom puppies?</summary>
+          <p>Yes — from 12 weeks old (after second vaccinations). The puppy first groom is a gentle intro: bath, brush, nails, face/feet tidy and tonnes of praise.</p>
+        </details>
+        <details>
+          <summary>Are seniors and special-needs dogs welcome?</summary>
+          <p>Always. We use a low-stress table, padded mats, warm water, and we'll pause whenever your senior asks for a break.</p>
+        </details>
+        <details>
+          <summary>Do you do mobile grooming?</summary>
+          <p>Yes — fully-equipped van within a 10-mile radius. Great for reactive dogs, multi-dog households, or simply when life is busy.</p>
+        </details>
+        <details>
+          <summary>What about matted coats?</summary>
+          <p>We never tug or hurt. If a coat is severely matted we'll humanely shave it short and help you grow it back with a brushing plan. Coats grow — comfort first.</p>
+        </details>
+        <details>
+          <summary>How do I pay & what's your cancellation policy?</summary>
+          <p>Card, cash or bank transfer at pickup. Cancel free up to 24 hours before; after that we charge 50% so we can offer the slot to another pup.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div>
+        <h2>Ready for the floofiest day of their life?</h2>
+        <p>Book in 60 seconds. We'll handle the rest.</p>
+      </div>
+      <a class="btn btn-primary btn-large" href="#book">Book a groom 🐾</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section alt" id="contact">
+      <header class="section-head">
+        <p class="kicker">Find us</p>
+        <h2>Say hi to Happy Harry's</h2>
+      </header>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>📍 Studio</h3>
+          <p>14 Bramble Lane<br/>Riverside, RV1 4PW</p>
+        </div>
+        <div class="contact-card">
+          <h3>📞 Call or text</h3>
+          <p><a href="tel:+441234567890">01234 567 890</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>✉️ Email</h3>
+          <p><a href="mailto:hello@happyharrys.dog">hello@happyharrys.dog</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>🕒 Hours</h3>
+          <p>Mon–Sat 8am–6pm<br/>Sun 10am–4pm</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Happy Harry's Dog Grooming · Made with 🐾 and a lot of treats.</p>
+    <p class="socials"><a href="#" aria-label="Instagram">📸 Instagram</a> · <a href="#" aria-label="Facebook">👍 Facebook</a> · <a href="#" aria-label="TikTok">🎬 TikTok</a></p>
+  </footer>
+
+  <!-- Floating chat -->
+  <button class="chat-fab" id="chatFab" aria-label="Chat with Harry">
+    <span aria-hidden="true">💬</span>
+  </button>
+  <div class="chat-panel" id="chatPanel" hidden>
+    <header><strong>Chat with Harry</strong> <button class="chat-close" aria-label="Close chat">×</button></header>
+    <div class="chat-log" id="chatLog">
+      <div class="msg bot">Hi! 🐶 I'm Harry's helper. How can I make your dog's day better?</div>
+    </div>
+    <div class="chat-quick">
+      <button data-q="What services do you offer?">Services</button>
+      <button data-q="How much for a small dog full groom?">Pricing</button>
+      <button data-q="Do you do mobile?">Mobile</button>
+      <button data-q="My dog is anxious, can you help?">Anxious dog</button>
+    </div>
+    <form class="chat-input" id="chatForm">
+      <input id="chatText" placeholder="Type a message…" autocomplete="off"/>
+      <button type="submit" aria-label="Send">➤</button>
+    </form>
+  </div>
+
+  <!-- Paw-print cursor trail container -->
+  <div class="paws" id="paws" aria-hidden="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
