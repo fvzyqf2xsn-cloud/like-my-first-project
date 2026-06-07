@@ -1,0 +1,32 @@
+{
+  "faqs": [
+    {
+      "q": "Is my bank data safe?",
+      "a": "Completely safe! Your statement never leaves your device — Snip runs entirely in your browser. We can't see your data even if we wanted to."
+    },
+    {
+      "q": "What banks work with Snip?",
+      "a": "Any UK bank that lets you export a CSV — that's Monzo, Starling, HSBC, Barclays, Lloyds, NatWest, Halifax and more. We've got step-by-step guides for each one."
+    },
+    {
+      "q": "How accurate is the scan?",
+      "a": "Very. Snip looks for charges that repeat with the same name and amount — those are almost always subscriptions. Anything one-off (like a supermarket) gets filtered out automatically."
+    },
+    {
+      "q": "What's Snip Pro?",
+      "a": "Pro gives you the full action plan — which subs to cancel, which to negotiate down, and ready-to-send letters. It also watches your statements all year and alerts you the moment a new charge appears. 7-day free trial."
+    },
+    {
+      "q": "Can Snip cancel for me?",
+      "a": "We can't cancel on your behalf — but we give you the exact button to click, the number to call, or a pre-written email ready to send. Concierge members get us to handle the awkward ones."
+    },
+    {
+      "q": "How much does Pro cost?",
+      "a": "Pro is £4.75/month (or £57/year — that's two months free). There's a 7-day free trial, no card needed upfront. Cancel any time, no questions asked."
+    },
+    {
+      "q": "Will this work on my phone?",
+      "a": "Yep! Snip works on any device with a browser. Export your CSV on your phone, come straight here, and you're done in under two minutes."
+    }
+  ]
+}
