@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-canvas text-ink antialiased;
+    font-feature-settings: "cv01", "cv03", "ss01";
+  }
+
+  /* Tabular, lining figures for stats and any numeric data. */
+  .tabular-nums {
+    font-feature-settings: "tnum", "lnum";
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  /* Consistent rose focus ring across interactive elements. */
+  :where(a, button, input, textarea, select, [tabindex]):focus-visible {
+    @apply outline-none ring-2 ring-accent/40 ring-offset-2 ring-offset-canvas;
+  }
+
+  ::selection {
+    background-color: rgba(201, 117, 107, 0.18);
+  }
+}
+
+@layer utilities {
+  /* Skeleton shimmer used by the loading primitives. */
+  .skeleton-shimmer::after {
+    content: "";
+    @apply absolute inset-0;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(176, 90, 80, 0.06),
+      transparent
+    );
+    transform: translateX(-100%);
+    animation: shimmer 1.4s ease-in-out infinite;
+  }
+
+  /* Subtle dotted paw texture for soft section backgrounds. */
+  .paw-grid {
+    background-image: radial-gradient(
+      rgba(201, 117, 107, 0.08) 1px,
+      transparent 1px
+    );
+    background-size: 22px 22px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-wag,
+    .animate-float-soft,
+    .animate-fade-up,
+    .animate-fade-in {
+      animation: none !important;
+    }
+  }
+}
